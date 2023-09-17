@@ -25,7 +25,7 @@ The Natours project focuses on empowering tourists to explore and book breathtak
 
 Click below to watch a demo of the Natours project:
 
-[[Watch Demo](https://vimeo.com/865247083?share=copy)
+[Watch Demo](https://vimeo.com/865247083?share=copy)
 
 ## Technologies Showcased
 
